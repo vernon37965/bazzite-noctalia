@@ -19,5 +19,5 @@ end)
 
 -- Keyboard shortcuts
 hl.bind(mainMod .. "+Return", hl.dsp.exec_cmd("kitty"))
-hl.bind(mainMod .. "+Q", hl.dsp.close_window())
+hl.bind(mainMod .. "+Q", hl.dsp.window.close())
 hl.bind(mainMod .. "+Space", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
